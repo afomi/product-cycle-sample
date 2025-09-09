@@ -1,15 +1,23 @@
 {
   "metadata": {
-    "generated_at": "2025-09-09T21:40:06.606777Z",
-    "total_personas": 3,
+    "generated_at": "2025-09-09T22:34:31.292327Z",
+    "total_personas": 4,
     "total_use_cases": 2,
     "validation_summary": {
       "orphaned_use_cases": 1,
-      "personas_missing_use_cases": 2,
+      "personas_missing_use_cases": 3,
       "validation_errors": []
     }
   },
   "personas": [
+    {
+      "id": "another",
+      "name": "Another",
+      "description": "Hi",
+      "responsibilities": [],
+      "skills": [],
+      "goals": []
+    },
     {
       "id": "form_manager",
       "name": "Form Manager",
@@ -105,6 +113,14 @@
   ],
   "validation_details": {
     "personas_without_use_cases": [
+      {
+        "id": "another",
+        "name": "Another",
+        "description": "Hi",
+        "responsibilities": [],
+        "skills": [],
+        "goals": []
+      },
       {
         "id": "form_manager",
         "name": "Form Manager",
