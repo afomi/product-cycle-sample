@@ -1,0 +1,159 @@
+{
+  "metadata": {
+    "generated_at": "2025-09-09T21:40:06.606777Z",
+    "total_personas": 3,
+    "total_use_cases": 2,
+    "validation_summary": {
+      "orphaned_use_cases": 1,
+      "personas_missing_use_cases": 2,
+      "validation_errors": []
+    }
+  },
+  "personas": [
+    {
+      "id": "form_manager",
+      "name": "Form Manager",
+      "description": "User who manages one or more Forms for the purposes of customer feedback",
+      "responsibilities": [
+        "Create and configure forms",
+        "Manage form responses",
+        "Add/remove team members from forms",
+        "Deploy forms to websites"
+      ],
+      "skills": [
+        "Content management",
+        "Basic web integration",
+        "Data analysis"
+      ],
+      "goals": [
+        "Collect meaningful user feedback",
+        "Streamline feedback processes",
+        "Share insights with stakeholders"
+      ]
+    },
+    {
+      "id": "ryan",
+      "name": "Ryan",
+      "description": "Yep",
+      "responsibilities": [],
+      "skills": [],
+      "goals": []
+    },
+    {
+      "id": "system_administrator",
+      "name": "System Administrator",
+      "description": "Manages all aspects of the application, including users, organizations, forms, and system configuration",
+      "responsibilities": [
+        "User management and permissions",
+        "Organization setup and configuration",
+        "Form template management",
+        "System monitoring and maintenance"
+      ],
+      "skills": [
+        "System administration",
+        "Database management",
+        "Security best practices"
+      ],
+      "goals": [
+        "Maintain system security and performance",
+        "Enable organizations to effectively use the platform",
+        "Monitor and troubleshoot issues"
+      ]
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "manage_users",
+      "priority": "high",
+      "status": "active",
+      "description": "System administrators need the ability to create, update, deactivate, and manage permissions for user accounts across the platform",
+      "title": "Manage Users",
+      "persona": "system_administrator",
+      "user_story": "As a System Administrator, I want to manage user accounts, so that I can maintain system security and user access",
+      "acceptance_criteria": [
+        "Can create new user accounts",
+        "Can deactivate existing users",
+        "Can modify user permissions",
+        "Can view user activity logs",
+        "Can reset user passwords"
+      ],
+      "test_scenarios": [
+        "Create a new user with valid data",
+        "Attempt to create user with duplicate email",
+        "Deactivate an active user account",
+        "Reactivate a deactivated user"
+      ]
+    },
+    {
+      "id": "orphaned_use_case",
+      "priority": "medium",
+      "status": "draft",
+      "description": "This use case doesn't have an associated persona and should be flagged as orphaned",
+      "title": "Export Data",
+      "persona": null,
+      "user_story": "As a user, I want to export my data, so that I can use it in external tools",
+      "acceptance_criteria": [
+        "Can export data in CSV format",
+        "Can export data in JSON format",
+        "Export includes all relevant fields"
+      ],
+      "test_scenarios": [
+        "Export data as CSV",
+        "Export data as JSON"
+      ]
+    }
+  ],
+  "validation_details": {
+    "personas_without_use_cases": [
+      {
+        "id": "form_manager",
+        "name": "Form Manager",
+        "description": "User who manages one or more Forms for the purposes of customer feedback",
+        "responsibilities": [
+          "Create and configure forms",
+          "Manage form responses",
+          "Add/remove team members from forms",
+          "Deploy forms to websites"
+        ],
+        "skills": [
+          "Content management",
+          "Basic web integration",
+          "Data analysis"
+        ],
+        "goals": [
+          "Collect meaningful user feedback",
+          "Streamline feedback processes",
+          "Share insights with stakeholders"
+        ]
+      },
+      {
+        "id": "ryan",
+        "name": "Ryan",
+        "description": "Yep",
+        "responsibilities": [],
+        "skills": [],
+        "goals": []
+      }
+    ],
+    "use_cases_without_personas": [
+      {
+        "id": "orphaned_use_case",
+        "priority": "medium",
+        "status": "draft",
+        "description": "This use case doesn't have an associated persona and should be flagged as orphaned",
+        "title": "Export Data",
+        "persona": null,
+        "user_story": "As a user, I want to export my data, so that I can use it in external tools",
+        "acceptance_criteria": [
+          "Can export data in CSV format",
+          "Can export data in JSON format",
+          "Export includes all relevant fields"
+        ],
+        "test_scenarios": [
+          "Export data as CSV",
+          "Export data as JSON"
+        ]
+      }
+    ]
+  }
+}
